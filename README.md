@@ -8,7 +8,6 @@ Hi, I’m Jison, an Artificial Intelligence & Data Science student and aspiring 
 - 💻 AI / Full-Stack Engineering Enthusiast
 - 🏢 Currently interning at RESCIGER
 - 🚀 Working on a headless e-commerce application
-- 📚 Currently learning Python for AI, Machine Learning, Generative AI, RAG, and AI Agents
 - 🤝 Open to collaborating on AI, AI Agent, Machine Learning, and Full-Stack projects
 
 ## 🌐 Socials:
@@ -46,30 +45,3 @@ Hi, I’m Jison, an Artificial Intelligence & Data Science student and aspiring 
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-
-## 🐍 GitHub Contribution Snake
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/jison-tech/jison-tech/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/jison-tech/jison-tech/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/jison-tech/jison-tech/output/github-snake.svg"
-  />
-</picture>
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
-
-
-
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
